@@ -1,4 +1,4 @@
 interface:
-  display_name: "黑猫变装"
-  short_description: "把一张授权人像做成带黑猫边饰、节拍和音轨的竖屏变装短片"
-  default_prompt: "用 $black-cat-transform 把我上传的照片做成一条黑猫变装短片。"
+  display_name: "黑猫变装 · 纯享版"
+  short_description: "一张正脸照，在本机做出猫耳扑镜、回眸和鞋底转场的纯享短片"
+  default_prompt: "用 $black-cat-transform 把我上传的正脸照做成黑猫变装纯享版，发给我有声视频。"
